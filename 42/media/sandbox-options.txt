@@ -1,0 +1,179 @@
+VERSION = 1,
+
+option JMXP.SprintRunXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 1,
+    page = JMXP,
+    translation = JMXP_SprintRunXP,
+}
+
+option JMXP.SprintSprintXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 2,
+    page = JMXP,
+    translation = JMXP_SprintSprintXP,
+}
+
+option JMXP.SprintTiles
+{
+    type = integer,
+    min = 1,
+    max = 10000,
+    default = 30,
+    page = JMXP,
+    translation = JMXP_SprintTiles,
+}
+
+option JMXP.SprintZombieMult
+{
+    type = double,
+    min = 0,
+    max = 100,
+    default = 2,
+    page = JMXP,
+    translation = JMXP_SprintZombieMult,
+}
+
+option JMXP.SprintZombieRange
+{
+    type = integer,
+    min = 0,
+    max = 100,
+    default = 5,
+    page = JMXP,
+    translation = JMXP_SprintZombieRange,
+}
+
+option JMXP.SprintGiveFitness
+{
+    type = boolean,
+    default = true,
+    page = JMXP,
+    translation = JMXP_SprintGiveFitness,
+}
+
+option JMXP.NimbleXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 1,
+    page = JMXP,
+    translation = JMXP_NimbleXP,
+}
+
+option JMXP.NimbleTiles
+{
+    type = integer,
+    min = 1,
+    max = 10000,
+    default = 10,
+    page = JMXP,
+    translation = JMXP_NimbleTiles,
+}
+
+option JMXP.NimbleZombieMult
+{
+    type = double,
+    min = 0,
+    max = 100,
+    default = 2,
+    page = JMXP,
+    translation = JMXP_NimbleZombieMult,
+}
+
+option JMXP.NimbleZombieRange
+{
+    type = integer,
+    min = 0,
+    max = 100,
+    default = 5,
+    page = JMXP,
+    translation = JMXP_NimbleZombieRange,
+}
+
+option JMXP.StrengthWallXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 3,
+    page = JMXP,
+    translation = JMXP_StrengthWallXP,
+}
+
+option JMXP.StrengthZombieMult
+{
+    type = double,
+    min = 0,
+    max = 100,
+    default = 2,
+    page = JMXP,
+    translation = JMXP_StrengthZombieMult,
+}
+
+option JMXP.StrengthZombieRange
+{
+    type = integer,
+    min = 0,
+    max = 100,
+    default = 5,
+    page = JMXP,
+    translation = JMXP_StrengthZombieRange,
+}
+
+option JMXP.StrengthDragXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 1,
+    page = JMXP,
+    translation = JMXP_StrengthDragXP,
+}
+
+option JMXP.FitnessFenceXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 1,
+    page = JMXP,
+    translation = JMXP_FitnessFenceXP,
+}
+
+option JMXP.FitnessZombieMult
+{
+    type = double,
+    min = 0,
+    max = 100,
+    default = 2,
+    page = JMXP,
+    translation = JMXP_FitnessZombieMult,
+}
+
+option JMXP.FitnessZombieRange
+{
+    type = integer,
+    min = 0,
+    max = 100,
+    default = 5,
+    page = JMXP,
+    translation = JMXP_FitnessZombieRange,
+}
+
+option JMXP.FirstAidSterilizeXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 1,
+    page = JMXP,
+    translation = JMXP_FirstAidSterilizeXP,
+}
