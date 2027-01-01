@@ -1,6 +1,6 @@
 -- First Aid XP for washing yourself, your gear or your items at a water source.
 -- Only counts when there was blood or dirt to remove, so washing something clean awards nothing.
--- Washing with soap (FirstAidWashXP) and without soap (FirstAidWashNoSoapXP) award separate amounts.
+-- Awards the same amount (FirstAidWashXP) with or without soap.
 -- Cleaning bandages by crafting is a recipe instead, see JMMWTL_Crafting.lua.
 
 local function hasDirtyPart(item)
@@ -24,11 +24,11 @@ local function needsWashing(item)
     return item:getItemAfterCleaning() ~= nil
 end
 
-local function awardWash(player, hadSoap)
+local function awardWash(player)
     local vars = SandboxVars.JMMWTL
-    if not vars then return end
-    local amount = hadSoap and vars.FirstAidWashXP or vars.FirstAidWashNoSoapXP
-    if amount > 0 then addXp(player, Perks.Doctor, amount) end
+    if vars and vars.FirstAidWashXP > 0 then
+        addXp(player, Perks.Doctor, vars.FirstAidWashXP)
+    end
 end
 
 local installed = false
@@ -44,8 +44,7 @@ local function install()
 
         local wasDirty = needsWashing(self.item)
         local completed = originalWashItem(self, ...)
-        -- The game sets noSoap to false when there was soap left for this item.
-        if completed and wasDirty then awardWash(self.character, self.noSoap == false) end
+        if completed and wasDirty then awardWash(self.character) end
         return completed
     end
 
@@ -55,11 +54,9 @@ local function install()
 
         -- The water required is the number of body parts with blood or dirt on them.
         local dirtyBefore = ISWashYourself.GetRequiredWater(self.character)
-        -- Checked before washing, as the wash can use up the last of the soap.
-        local hadSoap = ISWashYourself.GetSoapRemaining(self.soaps) > 0
         local completed = originalWashSelf(self, ...)
         if completed and ISWashYourself.GetRequiredWater(self.character) < dirtyBefore then
-            awardWash(self.character, hadSoap)
+            awardWash(self.character)
         end
         return completed
     end
