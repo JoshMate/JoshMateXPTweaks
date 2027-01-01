@@ -3,9 +3,10 @@ New, highly configurable ways to earn XP for existing skills. Built for Build 42
 
 Adding more consistent XP gains to tasks that either award no XP or do it randomly which leads to inconsistent levelling.
 
-The default values are set to be quite low as to not affect vanilla balance too much. 
+The default values have been tested and hand tweaked to not disrupt vanilla balance / training methods / leveling speeds.
 
 You can tweak all of them in detail in the sandbox settings or turn them off individually by setting 0 etc...
+
 
 [h2]How you earn XP[/h2]
 [list]
