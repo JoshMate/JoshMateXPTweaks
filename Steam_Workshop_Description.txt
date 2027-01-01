@@ -20,10 +20,13 @@ Let me know your ideas for new XP rewards or actions that should award XP and I 
 [*][b]First Aid:[/b] sterilize bandages / rags, wash things, and take medication
 [*][b]Tailoring:[/b] pick thread, rip clothing and sheets, and cut up denim, leather and belts
 [*][b]Welding:[/b] refill blow torches with propane
+[*][b]Blacksmithing:[/b] make charcoal from wood
 [*][b]Mechanics:[/b] inflate tires that are below max pressure
-[*][b]Electrical:[/b] replace broken light bulbs in lights
+[*][b]Electrical:[/b] replace broken light bulbs in lights and add batteries to radios, flashlights and lamps
 [/list]
 Running, sprinting, combat movement, corpse dragging and climbing fences or windows can give bonus XP when living zombies are close.
+
+Certain "Farmable" XP rewards have a configurable cooldown in in-game hours before they can award XP again, so they can't be farmed.
 
 [h2]Sandbox Settings (Default Values)[/h2]
 [b]Global[/b]
@@ -75,6 +78,10 @@ Running, sprinting, combat movement, corpse dragging and climbing fences or wind
 [list]
 [*]XP per blow torch refilled (1 XP)
 [/list]
+[b]Blacksmithing[/b]
+[list]
+[*]XP per batch of charcoal made (0.5 XP)
+[/list]
 [b]Mechanics[/b]
 [list]
 [*]XP per tire inflated (0.5 XP)
@@ -82,4 +89,7 @@ Running, sprinting, combat movement, corpse dragging and climbing fences or wind
 [b]Electrical[/b]
 [list]
 [*]XP per light bulb replaced (0.5 XP)
+[*]XP reward cooldown delay for light bulbs (1 Hour)
+[*]XP per battery added (0.5 XP)
+[*]XP reward cooldown delay for batteries (1 Hour)
 [/list]

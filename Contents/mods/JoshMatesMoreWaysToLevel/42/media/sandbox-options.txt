@@ -248,6 +248,16 @@ option JMMWTL.WeldingRefillXP
     translation = JMMWTL_WeldingRefillXP,
 }
 
+option JMMWTL.BlacksmithingCharcoalXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 0.5,
+    page = JMMWTL,
+    translation = JMMWTL_BlacksmithingCharcoalXP,
+}
+
 option JMMWTL.MechanicsInflateXP
 {
     type = double,
@@ -266,4 +276,34 @@ option JMMWTL.ElectricalBulbXP
     default = 0.5,
     page = JMMWTL,
     translation = JMMWTL_ElectricalBulbXP,
+}
+
+option JMMWTL.ElectricalBulbCooldown
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 1,
+    page = JMMWTL,
+    translation = JMMWTL_ElectricalBulbCooldown,
+}
+
+option JMMWTL.ElectricalBatteryXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 0.5,
+    page = JMMWTL,
+    translation = JMMWTL_ElectricalBatteryXP,
+}
+
+option JMMWTL.ElectricalBatteryCooldown
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 1,
+    page = JMMWTL,
+    translation = JMMWTL_ElectricalBatteryCooldown,
 }

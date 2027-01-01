@@ -50,8 +50,16 @@
     "Sandbox_JMMWTL_TailoringRipXP_tooltip": "XP awarded per piece of clothing, sheet, belt or leather ripped or cut up for materials.",
     "Sandbox_JMMWTL_WeldingRefillXP": "Welding XP - Blow Torch Refilling",
     "Sandbox_JMMWTL_WeldingRefillXP_tooltip": "XP awarded per blow torch refilled with propane.",
+    "Sandbox_JMMWTL_BlacksmithingCharcoalXP": "Blacksmithing XP - Making Charcoal",
+    "Sandbox_JMMWTL_BlacksmithingCharcoalXP_tooltip": "XP awarded each time you make a batch of charcoal from wood.",
     "Sandbox_JMMWTL_MechanicsInflateXP": "Mechanics XP - Tire Inflating",
     "Sandbox_JMMWTL_MechanicsInflateXP_tooltip": "XP awarded per tire successfully inflated that was below its max pressure.",
     "Sandbox_JMMWTL_ElectricalBulbXP": "Electrical XP - Replacing Light Bulbs",
-    "Sandbox_JMMWTL_ElectricalBulbXP_tooltip": "XP awarded per light bulb added to a light that has no bulb."
+    "Sandbox_JMMWTL_ElectricalBulbXP_tooltip": "XP awarded per light bulb added to a light that has no bulb.",
+    "Sandbox_JMMWTL_ElectricalBulbCooldown": "Electrical XP - Replacing Light Bulbs XP Reward Cooldown Delay (Hours)",
+    "Sandbox_JMMWTL_ElectricalBulbCooldown_tooltip": "In-game hours after receiving this XP reward before you can receive it again. Set to 0 for no cooldown.",
+    "Sandbox_JMMWTL_ElectricalBatteryXP": "Electrical XP - Adding Batteries",
+    "Sandbox_JMMWTL_ElectricalBatteryXP_tooltip": "XP awarded per battery added to a radio, flashlight, lamp or other item that has no battery.",
+    "Sandbox_JMMWTL_ElectricalBatteryCooldown": "Electrical XP - Adding Batteries XP Reward Cooldown Delay (Hours)",
+    "Sandbox_JMMWTL_ElectricalBatteryCooldown_tooltip": "In-game hours after receiving this XP reward before you can receive it again. Set to 0 for no cooldown."
 }
