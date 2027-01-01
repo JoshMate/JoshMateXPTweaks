@@ -217,3 +217,13 @@ option JMXP.MechanicsInflateXP
     page = JMXP,
     translation = JMXP_MechanicsInflateXP,
 }
+
+option JMXP.ElectricalBulbXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 0.5,
+    page = JMXP,
+    translation = JMXP_ElectricalBulbXP,
+}

@@ -43,5 +43,7 @@
     "Sandbox_JMXP_WeldingRefillXP": "Welding XP - Blow Torch Refilling",
     "Sandbox_JMXP_WeldingRefillXP_tooltip": "XP awarded per blow torch refilled with propane.",
     "Sandbox_JMXP_MechanicsInflateXP": "Mechanics XP - Tire Inflating",
-    "Sandbox_JMXP_MechanicsInflateXP_tooltip": "XP awarded per tire successfully inflated that was below its max pressure."
+    "Sandbox_JMXP_MechanicsInflateXP_tooltip": "XP awarded per tire successfully inflated that was below its max pressure.",
+    "Sandbox_JMXP_ElectricalBulbXP": "Electrical XP - Replacing Light Bulbs",
+    "Sandbox_JMXP_ElectricalBulbXP_tooltip": "XP awarded per light bulb added to a light that has no bulb."
 }
