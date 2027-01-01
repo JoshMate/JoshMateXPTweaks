@@ -14,7 +14,7 @@ You can tweak all of them in detail in the sandbox settings or turn them off ind
 [*][b]Nimble:[/b] move in combat stance
 [*][b]Strength:[/b] climb tall fences, drag corpses and force doors open with a crowbar
 [*][b]Fitness:[/b] hop short fences and climb through windows
-[*][b]First Aid:[/b] sterilize bandages and rags, wash yourself, your gear and your items
+[*][b]First Aid:[/b] sterilize bandages and rags, wash yourself, your gear and your items (using soap earns more)
 [*][b]Tailoring:[/b] pick thread, rip clothing and sheets, and cut up denim, leather and belts
 [*][b]Welding:[/b] refill blow torches with propane
 [*][b]Mechanics:[/b] inflate tires that are below max pressure
@@ -30,7 +30,7 @@ Running, sprinting, combat movement, corpse dragging and climbing fences or wind
 [b]Sprinting[/b]
 [list]
 [*]XP when running or sprinting (1)
-[*]Tiles required to gain XP (30)
+[*]Tiles required to gain XP (50)
 [*]Zombie XP multiplier (x2)
 [*]Also gain Fitness XP (On)
 [/list]
@@ -58,12 +58,13 @@ Running, sprinting, combat movement, corpse dragging and climbing fences or wind
 [/list]
 [b]First Aid[/b]
 [list]
-[*]XP per item sterilized (1)
-[*]XP per wash of yourself, a piece of gear or an item (0.2)
+[*]XP per item sterilized (0.5)
+[*]XP per wash of yourself, a piece of gear or an item without soap (0.05)
+[*]XP per wash of yourself, a piece of gear or an item with soap (0.2)
 [/list]
 [b]Tailoring[/b]
 [list]
-[*]XP per thread picked (0.25)
+[*]XP per thread picked (0.2)
 [*]XP per item ripped or cut up (0.2)
 [/list]
 [b]Welding[/b]
@@ -72,7 +73,7 @@ Running, sprinting, combat movement, corpse dragging and climbing fences or wind
 [/list]
 [b]Mechanics[/b]
 [list]
-[*]XP per tire inflated (1)
+[*]XP per tire inflated (0.5)
 [/list]
 [b]Electrical[/b]
 [list]

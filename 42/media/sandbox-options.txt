@@ -188,6 +188,16 @@ option JMMWTL.FirstAidSterilizeXP
     translation = JMMWTL_FirstAidSterilizeXP,
 }
 
+option JMMWTL.FirstAidWashNoSoapXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 0.05,
+    page = JMMWTL,
+    translation = JMMWTL_FirstAidWashNoSoapXP,
+}
+
 option JMMWTL.FirstAidWashXP
 {
     type = double,

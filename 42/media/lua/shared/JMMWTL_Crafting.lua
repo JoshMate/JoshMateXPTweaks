@@ -17,7 +17,7 @@ local RECIPE_XP = {
     PickThread = { perk = "Tailoring", setting = "TailoringThreadXP" },
     PickAramidThread = { perk = "Tailoring", setting = "TailoringThreadXP" },
     RefillBlowTorch = { perk = "MetalWelding", setting = "WeldingRefillXP" },
-    CleanBandage = { perk = "Doctor", setting = "FirstAidWashXP" },
+    CleanBandage = { perk = "Doctor", setting = "FirstAidWashNoSoapXP" }, -- the recipe only uses water
 }
 
 local function countCreated(action)
