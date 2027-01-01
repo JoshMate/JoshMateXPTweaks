@@ -23,20 +23,31 @@ local function addDistance(player, state, key, distance, needed, command)
     end
 end
 
+-- Climb kind -> animation variable holding the outcome, and the outcomes that count as a clean climb.
+-- "obstacleEnd" is climbing through a window and over furniture on the other side.
+local FENCE_OUTCOME = { variable = "ClimbFenceOutcome", success = { success = true } }
+local CLIMB_OUTCOMES = {
+    TallFence = FENCE_OUTCOME,
+    ShortFence = FENCE_OUTCOME,
+    Window = { variable = "ClimbWindowOutcome", success = { success = true, obstacleEnd = true } },
+}
+
 local function climbKind(player)
     if player:isCurrentState(ClimbOverWallState.instance()) then return "TallFence" end
     if player:isCurrentState(ClimbOverFenceState.instance()) then return "ShortFence" end
+    if player:isCurrentState(ClimbThroughWindowState.instance()) then return "Window" end
     return nil
 end
 
--- Award only when the climb ends with a "success" outcome and the player actually moved across.
+-- Award only when the climb ends with a successful outcome and the player actually moved across.
 local function updateClimb(player, state, x, y)
     local kind = climbKind(player)
     local climb = state.climb
 
     if climb and climb.kind ~= kind then
         local dx, dy = x - climb.x, y - climb.y
-        if climb.outcome == "success" and (dx * dx + dy * dy) >= 0.25 then
+        local succeeded = climb.outcome and CLIMB_OUTCOMES[climb.kind].success[climb.outcome]
+        if succeeded and (dx * dx + dy * dy) >= 0.25 then
             sendClientCommand(player, MODULE, climb.kind, {})
         end
         state.climb = nil
@@ -46,7 +57,7 @@ local function updateClimb(player, state, x, y)
         if not state.climb then
             state.climb = { kind = kind, x = x, y = y }
         end
-        state.climb.outcome = player:getVariableString("ClimbFenceOutcome")
+        state.climb.outcome = player:getVariableString(CLIMB_OUTCOMES[kind].variable)
     end
 
     return kind ~= nil

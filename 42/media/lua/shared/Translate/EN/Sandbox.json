@@ -16,6 +16,10 @@
     "Sandbox_JMXP_NimbleTiles_tooltip": "Number of tiles to cover in combat stance per award.",
     "Sandbox_JMXP_NimbleZombieMult": "Nimble XP - Combat Stance Zombies Close Multiplier",
     "Sandbox_JMXP_NimbleZombieMult_tooltip": "How much to multiply the XP gain by when zombies are considered close.",
+    "Sandbox_JMXP_NimbleWindowXP": "Nimble XP - Window Climbing",
+    "Sandbox_JMXP_NimbleWindowXP_tooltip": "XP per successful climb through a window.",
+    "Sandbox_JMXP_NimbleWindowZombieMult": "Nimble XP - Window Climbing Zombies Close Multiplier",
+    "Sandbox_JMXP_NimbleWindowZombieMult_tooltip": "How much to multiply the XP gain by when zombies are considered close.",
     "Sandbox_JMXP_StrengthWallXP": "Strength XP - Tall Fence",
     "Sandbox_JMXP_StrengthWallXP_tooltip": "XP per successful tall fence climb.",
     "Sandbox_JMXP_StrengthZombieMult": "Strength XP - Tall Fence Zombies Close Multiplier",
@@ -24,6 +28,8 @@
     "Sandbox_JMXP_StrengthDragXP_tooltip": "XP awarded each time the required tiles are covered while dragging a corpse.",
     "Sandbox_JMXP_StrengthDragTiles": "Strength XP - Corpse Dragging Tiles Required",
     "Sandbox_JMXP_StrengthDragTiles_tooltip": "Number of tiles to cover per award.",
+    "Sandbox_JMXP_StrengthDragZombieMult": "Strength XP - Corpse Dragging Zombies Close Multiplier",
+    "Sandbox_JMXP_StrengthDragZombieMult_tooltip": "How much to multiply the XP gain by when zombies are considered close.",
     "Sandbox_JMXP_FitnessFenceXP": "Fitness XP - Short Fence",
     "Sandbox_JMXP_FitnessFenceXP_tooltip": "XP per successful short fence climb.",
     "Sandbox_JMXP_FitnessZombieMult": "Fitness XP - Zombies Close Multiplier",
@@ -31,5 +37,7 @@
     "Sandbox_JMXP_FirstAidSterilizeXP": "First Aid XP - Bandage Sterilizing",
     "Sandbox_JMXP_FirstAidSterilizeXP_tooltip": "XP awarded per bandage, rag or other dressing sterilized.",
     "Sandbox_JMXP_TailoringThreadXP": "Tailoring XP - Picking Thread",
-    "Sandbox_JMXP_TailoringThreadXP_tooltip": "XP awarded per thread picked."
+    "Sandbox_JMXP_TailoringThreadXP_tooltip": "XP awarded per thread picked.",
+    "Sandbox_JMXP_WeldingRefillXP": "Welding XP - Blow Torch Refilling",
+    "Sandbox_JMXP_WeldingRefillXP_tooltip": "XP awarded per blow torch refilled with propane."
 }

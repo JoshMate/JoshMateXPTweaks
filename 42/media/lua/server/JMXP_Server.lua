@@ -1,13 +1,19 @@
 -- Awards XP with authority (dedicated server, host, or single player).
 if isClient() then return end
 
+-- Only living, active zombies count. Skips dead zombies, zombies playing dead until they get up,
+-- and corpses being dragged (the game turns those into zombie objects while they are held).
+local function isLivingZombie(zombie)
+    return not zombie:isDead() and not zombie:isFakeDead() and not zombie:isReanimatedForGrappleOnly()
+end
+
 local function zombieNearby(player, range)
     if range <= 0 then return false end
     local zombies = player:getCell():getZombieList()
     local x, y, z = player:getX(), player:getY(), math.floor(player:getZ())
     for i = 0, zombies:size() - 1 do
         local zombie = zombies:get(i)
-        if not zombie:isDead() and math.floor(zombie:getZ()) == z then
+        if isLivingZombie(zombie) and math.floor(zombie:getZ()) == z then
             local dx, dy = zombie:getX() - x, zombie:getY() - y
             if dx * dx + dy * dy <= range * range then return true end
         end
@@ -34,13 +40,18 @@ local handlers = {
     Nimble = function(p, v)
         award(p, Perks.Nimble, boosted(p, v, v.NimbleXP, v.NimbleZombieMult))
     end,
+    Window = function(p, v)
+        award(p, Perks.Nimble, boosted(p, v, v.NimbleWindowXP, v.NimbleWindowZombieMult))
+    end,
     TallFence = function(p, v)
         award(p, Perks.Strength, boosted(p, v, v.StrengthWallXP, v.StrengthZombieMult))
     end,
     ShortFence = function(p, v)
         award(p, Perks.Fitness, boosted(p, v, v.FitnessFenceXP, v.FitnessZombieMult))
     end,
-    Drag = function(p, v) award(p, Perks.Strength, v.StrengthDragXP) end,
+    Drag = function(p, v)
+        award(p, Perks.Strength, boosted(p, v, v.StrengthDragXP, v.StrengthDragZombieMult))
+    end,
 }
 
 local function onClientCommand(module, command, player, args)

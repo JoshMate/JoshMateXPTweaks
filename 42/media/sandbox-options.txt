@@ -78,6 +78,26 @@ option JMXP.NimbleZombieMult
     translation = JMXP_NimbleZombieMult,
 }
 
+option JMXP.NimbleWindowXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 1,
+    page = JMXP,
+    translation = JMXP_NimbleWindowXP,
+}
+
+option JMXP.NimbleWindowZombieMult
+{
+    type = double,
+    min = 0,
+    max = 100,
+    default = 2,
+    page = JMXP,
+    translation = JMXP_NimbleWindowZombieMult,
+}
+
 option JMXP.StrengthWallXP
 {
     type = double,
@@ -103,7 +123,7 @@ option JMXP.StrengthDragXP
     type = double,
     min = 0,
     max = 1000,
-    default = 1,
+    default = 2,
     page = JMXP,
     translation = JMXP_StrengthDragXP,
 }
@@ -113,9 +133,19 @@ option JMXP.StrengthDragTiles
     type = integer,
     min = 1,
     max = 10000,
-    default = 1,
+    default = 3,
     page = JMXP,
     translation = JMXP_StrengthDragTiles,
+}
+
+option JMXP.StrengthDragZombieMult
+{
+    type = double,
+    min = 0,
+    max = 100,
+    default = 2,
+    page = JMXP,
+    translation = JMXP_StrengthDragZombieMult,
 }
 
 option JMXP.FitnessFenceXP
@@ -156,4 +186,14 @@ option JMXP.TailoringThreadXP
     default = 0.25,
     page = JMXP,
     translation = JMXP_TailoringThreadXP,
+}
+
+option JMXP.WeldingRefillXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 1,
+    page = JMXP,
+    translation = JMXP_WeldingRefillXP,
 }
