@@ -17,7 +17,7 @@ Let me know your ideas for new XP rewards or actions that should award XP and I 
 [*][b]Nimble:[/b] move in combat stance X number of tiles
 [*][b]Strength:[/b] climb tall fences, drag corpses and force doors open with a crowbar
 [*][b]Fitness:[/b] hop short fences and climb through windows
-[*][b]First Aid:[/b] sterilize bandages and rags, wash things, and take medication
+[*][b]First Aid:[/b] sterilize bandages / rags, wash things, and take medication
 [*][b]Tailoring:[/b] pick thread, rip clothing and sheets, and cut up denim, leather and belts
 [*][b]Welding:[/b] refill blow torches with propane
 [*][b]Mechanics:[/b] inflate tires that are below max pressure
@@ -61,7 +61,7 @@ Running, sprinting, combat movement, corpse dragging and climbing fences or wind
 [/list]
 [b]First Aid[/b]
 [list]
-[*]XP per item sterilized (0.5 XP)
+[*]XP per bandage sterilized (0.5 XP)
 [*]XP per wash (0.1 XP)
 [*]XP per medication taken (1 XP)
 [/list]
