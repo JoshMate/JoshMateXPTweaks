@@ -25,7 +25,7 @@ option JMMWTL.SprintingRunTiles
     type = integer,
     min = 1,
     max = 10000,
-    default = 30,
+    default = 50,
     page = JMMWTL,
     translation = JMMWTL_SprintingRunTiles,
 }
@@ -183,7 +183,7 @@ option JMMWTL.FirstAidSterilizeXP
     type = double,
     min = 0,
     max = 1000,
-    default = 1,
+    default = 0.5,
     page = JMMWTL,
     translation = JMMWTL_FirstAidSterilizeXP,
 }
@@ -203,7 +203,7 @@ option JMMWTL.TailoringThreadXP
     type = double,
     min = 0,
     max = 1000,
-    default = 0.20,
+    default = 0.2,
     page = JMMWTL,
     translation = JMMWTL_TailoringThreadXP,
 }
@@ -233,7 +233,7 @@ option JMMWTL.MechanicsInflateXP
     type = double,
     min = 0,
     max = 1000,
-    default = 1,
+    default = 0.5,
     page = JMMWTL,
     translation = JMMWTL_MechanicsInflateXP,
 }
