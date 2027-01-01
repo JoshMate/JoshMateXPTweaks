@@ -8,12 +8,13 @@ The default values are set to be quite low as to not affect vanilla balance, you
 [h2]How you earn XP[/h2]
 [list]
 [*][b]Sprinting:[/b] run or sprint (optionally earns Fitness too)
-[*][b]Nimble:[/b] move in combat stance and climb through windows
-[*][b]Strength:[/b] climb tall fences and drag corpses
-[*][b]Fitness:[/b] hop short fences
+[*][b]Nimble:[/b] move in combat stance
+[*][b]Strength:[/b] climb tall fences, drag corpses and force doors open with a crowbar
+[*][b]Fitness:[/b] hop short fences and climb through windows
 [*][b]First Aid:[/b] sterilize bandages and rags
 [*][b]Tailoring:[/b] pick thread
 [*][b]Welding:[/b] refill blow torches with propane
+[*][b]Mechanics:[/b] inflate tires that are below max pressure
 [/list]
 Running, sprinting, combat movement, corpse dragging and climbing fences or windows can give bonus XP when living zombies are close.
 
@@ -33,22 +34,23 @@ Running, sprinting, combat movement, corpse dragging and climbing fences or wind
 [list]
 [*]XP when moving in combat stance (1)
 [*]Tiles required to gain XP (10)
-[*]Zombie XP multiplier for combat stance (x2)
-[*]XP per window climbed through (1)
-[*]Zombie XP multiplier for windows (x2)
+[*]Zombie XP multiplier (x2)
 [/list]
 [b]Strength[/b]
 [list]
 [*]XP per tall fence climbed (3)
 [*]Zombie XP multiplier for climbing (x2)
-[*]XP when dragging a corpse (1)
-[*]Tiles required to gain XP for dragging (1)
+[*]XP when dragging a corpse (2)
+[*]Tiles required to gain XP for dragging (3)
 [*]Zombie XP multiplier for dragging (x2)
+[*]XP per door forced open (4)
 [/list]
 [b]Fitness[/b]
 [list]
 [*]XP per short fence hopped (1)
-[*]Zombie XP multiplier (x2)
+[*]Zombie XP multiplier for short fences (x2)
+[*]XP per window climbed through (1)
+[*]Zombie XP multiplier for windows (x2)
 [/list]
 [b]First Aid[/b]
 [list]
@@ -61,5 +63,9 @@ Running, sprinting, combat movement, corpse dragging and climbing fences or wind
 [b]Welding[/b]
 [list]
 [*]XP per blow torch refilled (1)
+[/list]
+[b]Mechanics[/b]
+[list]
+[*]XP per tire inflated (1)
 [/list]
 [i]XP gained is also affected by the game's own XP multipliers.[/i]

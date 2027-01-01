@@ -41,7 +41,7 @@ local handlers = {
         award(p, Perks.Nimble, boosted(p, v, v.NimbleXP, v.NimbleZombieMult))
     end,
     Window = function(p, v)
-        award(p, Perks.Nimble, boosted(p, v, v.NimbleWindowXP, v.NimbleWindowZombieMult))
+        award(p, Perks.Fitness, boosted(p, v, v.FitnessWindowXP, v.FitnessWindowZombieMult))
     end,
     TallFence = function(p, v)
         award(p, Perks.Strength, boosted(p, v, v.StrengthWallXP, v.StrengthZombieMult))
