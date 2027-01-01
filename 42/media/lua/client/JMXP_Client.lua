@@ -9,7 +9,7 @@ local function getState(player)
     local index = player:getPlayerNum()
     local state = tracked[index]
     if not state or state.player ~= player then
-        state = { player = player, run = 0, sprint = 0, nimble = 0, drag = 0 }
+        state = { player = player, run = 0, nimble = 0, drag = 0 }
         tracked[index] = state
     end
     return state
@@ -84,9 +84,7 @@ local function onPlayerUpdate(player)
 
     if isDraggingBody(player) then
         addDistance(player, state, "drag", distance, 1, "Drag")
-    elseif player:isSprinting() then
-        addDistance(player, state, "sprint", distance, vars.SprintTiles, "Sprint")
-    elseif player:isRunning() then
+    elseif player:isRunning() or player:isSprinting() then
         addDistance(player, state, "run", distance, vars.SprintTiles, "Run")
     elseif player:isAiming() then
         addDistance(player, state, "nimble", distance, vars.NimbleTiles, "Nimble")

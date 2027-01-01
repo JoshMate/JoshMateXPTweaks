@@ -13,13 +13,12 @@ The default values are set to be quite low as to not affect vanilla balance, you
 [*][b]Fitness:[/b] hop short fences
 [*][b]First Aid:[/b] sterilize bandages and rags
 [/list]
-Running, combat movement and fence climbing can give bonus XP when zombies are close.
+Running, sprinting, combat movement and fence climbing can give bonus XP when zombies are close.
 
 [h2]Sandbox settings (defaults)[/h2]
 [b]Sprinting[/b]
 [list]
-[*]XP when running (1)
-[*]XP when sprinting (2)
+[*]XP when running or sprinting (1)
 [*]Tiles required to gain XP (30)
 [*]Zombie XP multiplier (x2)
 [*]Zombie range in tiles (5)

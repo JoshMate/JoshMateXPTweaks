@@ -1,9 +1,7 @@
 {
     "Sandbox_JMXP": "Josh Mate's XP Tweaks",
-    "Sandbox_JMXP_SprintRunXP": "Sprinting XP - Running",
-    "Sandbox_JMXP_SprintRunXP_tooltip": "XP awarded each time the required tiles are covered while running.",
-    "Sandbox_JMXP_SprintSprintXP": "Sprinting XP - Sprinting",
-    "Sandbox_JMXP_SprintSprintXP_tooltip": "XP awarded each time the required tiles are covered while sprinting.",
+    "Sandbox_JMXP_SprintRunXP": "Sprinting XP - Running / Sprinting",
+    "Sandbox_JMXP_SprintRunXP_tooltip": "XP awarded each time the required tiles are covered while running or sprinting.",
     "Sandbox_JMXP_SprintTiles": "Sprinting XP - Tiles Required",
     "Sandbox_JMXP_SprintTiles_tooltip": "Number of tiles to cover per award.",
     "Sandbox_JMXP_SprintZombieMult": "Sprinting XP - Zombies Close Multiplier",

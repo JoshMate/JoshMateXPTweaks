@@ -10,16 +10,6 @@ option JMXP.SprintRunXP
     translation = JMXP_SprintRunXP,
 }
 
-option JMXP.SprintSprintXP
-{
-    type = double,
-    min = 0,
-    max = 1000,
-    default = 2,
-    page = JMXP,
-    translation = JMXP_SprintSprintXP,
-}
-
 option JMXP.SprintTiles
 {
     type = integer,

@@ -24,15 +24,13 @@ local function award(player, perk, amount)
     if amount > 0 then addXp(player, perk, amount) end
 end
 
-local function sprinting(player, v, base)
-    local amount = boosted(player, base, v.SprintZombieMult, v.SprintZombieRange)
-    award(player, Perks.Sprinting, amount)
-    if v.SprintGiveFitness then award(player, Perks.Fitness, amount) end
-end
-
 local handlers = {
-    Run = function(p, v) sprinting(p, v, v.SprintRunXP) end,
-    Sprint = function(p, v) sprinting(p, v, v.SprintSprintXP) end,
+    -- Covers both running and sprinting.
+    Run = function(p, v)
+        local amount = boosted(p, v.SprintRunXP, v.SprintZombieMult, v.SprintZombieRange)
+        award(p, Perks.Sprinting, amount)
+        if v.SprintGiveFitness then award(p, Perks.Fitness, amount) end
+    end,
     Nimble = function(p, v)
         award(p, Perks.Nimble, boosted(p, v.NimbleXP, v.NimbleZombieMult, v.NimbleZombieRange))
     end,
