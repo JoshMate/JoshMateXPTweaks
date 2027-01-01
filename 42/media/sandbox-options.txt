@@ -203,7 +203,7 @@ option JMMWTL.TailoringThreadXP
     type = double,
     min = 0,
     max = 1000,
-    default = 0.25,
+    default = 0.20,
     page = JMMWTL,
     translation = JMMWTL_TailoringThreadXP,
 }
