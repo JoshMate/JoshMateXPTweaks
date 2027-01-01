@@ -1,0 +1,12 @@
+version=1
+id=3868046350
+title=More Ways To Level
+description=New, highly configurable ways to earn XP for existing skills. Built for Build 42.23 with multiplayer support.
+description=
+description=Adding more consistent XP gains to tasks that either award no XP or do it randomly which leads to inconsistent levelling.
+description=
+description=The default values have been tested and hand tweaked to not disrupt vanilla balance / training methods / leveling speeds.
+description=
+description=You can tweak all of them in detail in the sandbox settings or turn them off individually by setting 0 etc...
+tags=Build 42;Balance;Multiplayer;Skills;QoL
+visibility=public
