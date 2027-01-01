@@ -35,7 +35,7 @@ local handlers = {
     Run = function(p, v)
         local amount = boosted(p, v, v.SprintingRunXP, v.SprintingRunZombieMult)
         award(p, Perks.Sprinting, amount)
-        if v.SprintingRunGiveFitness then award(p, Perks.Fitness, amount) end
+        if v.SprintingRunGiveFitness then award(p, Perks.Fitness, amount * v.SprintingRunFitnessMult) end
     end,
     CombatStance = function(p, v)
         award(p, Perks.Nimble, boosted(p, v, v.NimbleCombatStanceXP, v.NimbleCombatStanceZombieMult))

@@ -48,6 +48,16 @@ option JMMWTL.SprintingRunGiveFitness
     translation = JMMWTL_SprintingRunGiveFitness,
 }
 
+option JMMWTL.SprintingRunFitnessMult
+{
+    type = double,
+    min = 0,
+    max = 100,
+    default = 2,
+    page = JMMWTL,
+    translation = JMMWTL_SprintingRunFitnessMult,
+}
+
 option JMMWTL.NimbleCombatStanceXP
 {
     type = double,

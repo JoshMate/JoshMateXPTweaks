@@ -36,6 +36,7 @@ Running, sprinting, combat movement, corpse dragging and climbing fences or wind
 [*]Tiles required to gain XP (50 Tiles)
 [*]Zombie close XP multiplier for running or sprinting (x2)
 [*]Also gain Fitness XP (On)
+[*]Additional Fitness XP gained multiplier for running or sprinting (x2)
 [/list]
 [b]Nimble[/b]
 [list]
