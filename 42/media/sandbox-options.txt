@@ -1,5 +1,15 @@
 VERSION = 1,
 
+option JMXP.GlobalZombieRange
+{
+    type = integer,
+    min = 0,
+    max = 100,
+    default = 5,
+    page = JMXP,
+    translation = JMXP_GlobalZombieRange,
+}
+
 option JMXP.SprintRunXP
 {
     type = double,
@@ -28,16 +38,6 @@ option JMXP.SprintZombieMult
     default = 2,
     page = JMXP,
     translation = JMXP_SprintZombieMult,
-}
-
-option JMXP.SprintZombieRange
-{
-    type = integer,
-    min = 0,
-    max = 100,
-    default = 5,
-    page = JMXP,
-    translation = JMXP_SprintZombieRange,
 }
 
 option JMXP.SprintGiveFitness
@@ -78,16 +78,6 @@ option JMXP.NimbleZombieMult
     translation = JMXP_NimbleZombieMult,
 }
 
-option JMXP.NimbleZombieRange
-{
-    type = integer,
-    min = 0,
-    max = 100,
-    default = 5,
-    page = JMXP,
-    translation = JMXP_NimbleZombieRange,
-}
-
 option JMXP.StrengthWallXP
 {
     type = double,
@@ -108,16 +98,6 @@ option JMXP.StrengthZombieMult
     translation = JMXP_StrengthZombieMult,
 }
 
-option JMXP.StrengthZombieRange
-{
-    type = integer,
-    min = 0,
-    max = 100,
-    default = 5,
-    page = JMXP,
-    translation = JMXP_StrengthZombieRange,
-}
-
 option JMXP.StrengthDragXP
 {
     type = double,
@@ -126,6 +106,16 @@ option JMXP.StrengthDragXP
     default = 1,
     page = JMXP,
     translation = JMXP_StrengthDragXP,
+}
+
+option JMXP.StrengthDragTiles
+{
+    type = integer,
+    min = 1,
+    max = 10000,
+    default = 1,
+    page = JMXP,
+    translation = JMXP_StrengthDragTiles,
 }
 
 option JMXP.FitnessFenceXP
@@ -148,16 +138,6 @@ option JMXP.FitnessZombieMult
     translation = JMXP_FitnessZombieMult,
 }
 
-option JMXP.FitnessZombieRange
-{
-    type = integer,
-    min = 0,
-    max = 100,
-    default = 5,
-    page = JMXP,
-    translation = JMXP_FitnessZombieRange,
-}
-
 option JMXP.FirstAidSterilizeXP
 {
     type = double,
@@ -166,4 +146,14 @@ option JMXP.FirstAidSterilizeXP
     default = 1,
     page = JMXP,
     translation = JMXP_FirstAidSterilizeXP,
+}
+
+option JMXP.TailoringThreadXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 0.25,
+    page = JMXP,
+    translation = JMXP_TailoringThreadXP,
 }

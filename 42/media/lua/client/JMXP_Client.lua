@@ -83,7 +83,7 @@ local function onPlayerUpdate(player)
     if distance <= 0 or distance > MAX_STEP then return end
 
     if isDraggingBody(player) then
-        addDistance(player, state, "drag", distance, 1, "Drag")
+        addDistance(player, state, "drag", distance, vars.StrengthDragTiles, "Drag")
     elseif player:isRunning() or player:isSprinting() then
         addDistance(player, state, "run", distance, vars.SprintTiles, "Run")
     elseif player:isAiming() then

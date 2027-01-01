@@ -15,8 +15,8 @@ local function zombieNearby(player, range)
     return false
 end
 
-local function boosted(player, amount, multiplier, range)
-    if zombieNearby(player, range) then return amount * multiplier end
+local function boosted(player, v, amount, multiplier)
+    if zombieNearby(player, v.GlobalZombieRange) then return amount * multiplier end
     return amount
 end
 
@@ -27,18 +27,18 @@ end
 local handlers = {
     -- Covers both running and sprinting.
     Run = function(p, v)
-        local amount = boosted(p, v.SprintRunXP, v.SprintZombieMult, v.SprintZombieRange)
+        local amount = boosted(p, v, v.SprintRunXP, v.SprintZombieMult)
         award(p, Perks.Sprinting, amount)
         if v.SprintGiveFitness then award(p, Perks.Fitness, amount) end
     end,
     Nimble = function(p, v)
-        award(p, Perks.Nimble, boosted(p, v.NimbleXP, v.NimbleZombieMult, v.NimbleZombieRange))
+        award(p, Perks.Nimble, boosted(p, v, v.NimbleXP, v.NimbleZombieMult))
     end,
     TallFence = function(p, v)
-        award(p, Perks.Strength, boosted(p, v.StrengthWallXP, v.StrengthZombieMult, v.StrengthZombieRange))
+        award(p, Perks.Strength, boosted(p, v, v.StrengthWallXP, v.StrengthZombieMult))
     end,
     ShortFence = function(p, v)
-        award(p, Perks.Fitness, boosted(p, v.FitnessFenceXP, v.FitnessZombieMult, v.FitnessZombieRange))
+        award(p, Perks.Fitness, boosted(p, v, v.FitnessFenceXP, v.FitnessZombieMult))
     end,
     Drag = function(p, v) award(p, Perks.Strength, v.StrengthDragXP) end,
 }

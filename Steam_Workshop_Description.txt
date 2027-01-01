@@ -12,16 +12,20 @@ The default values are set to be quite low as to not affect vanilla balance, you
 [*][b]Strength:[/b] climb tall fences and drag corpses
 [*][b]Fitness:[/b] hop short fences
 [*][b]First Aid:[/b] sterilize bandages and rags
+[*][b]Tailoring:[/b] pick thread
 [/list]
 Running, sprinting, combat movement and fence climbing can give bonus XP when zombies are close.
 
 [h2]Sandbox settings (defaults)[/h2]
+[b]Global[/b]
+[list]
+[*]Zombie range in tiles (5)
+[/list]
 [b]Sprinting[/b]
 [list]
 [*]XP when running or sprinting (1)
 [*]Tiles required to gain XP (30)
 [*]Zombie XP multiplier (x2)
-[*]Zombie range in tiles (5)
 [*]Also gain Fitness XP (On)
 [/list]
 [b]Nimble[/b]
@@ -29,23 +33,25 @@ Running, sprinting, combat movement and fence climbing can give bonus XP when zo
 [*]XP when moving in combat stance (1)
 [*]Tiles required to gain XP (10)
 [*]Zombie XP multiplier (x2)
-[*]Zombie range in tiles (5)
 [/list]
 [b]Strength[/b]
 [list]
 [*]XP per tall fence climbed (3)
 [*]Zombie XP multiplier for climbing (x2)
-[*]Zombie range in tiles (5)
-[*]XP per tile of corpse dragging (1)
+[*]XP when dragging a corpse (1)
+[*]Tiles required to gain XP for dragging (1)
 [/list]
 [b]Fitness[/b]
 [list]
 [*]XP per short fence hopped (1)
 [*]Zombie XP multiplier (x2)
-[*]Zombie range in tiles (5)
 [/list]
 [b]First Aid[/b]
 [list]
 [*]XP per item sterilized (1)
+[/list]
+[b]Tailoring[/b]
+[list]
+[*]XP per thread picked (0.25)
 [/list]
 [i]XP gained is also affected by the game's own XP multipliers.[/i]
