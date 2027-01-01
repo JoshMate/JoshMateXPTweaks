@@ -17,7 +17,7 @@ local function install()
         -- The door is only unlocked after this function returns, so a forced one is still locked here.
         if instanceof(self.object, "IsoWindow") or not self.object:isLocked() then return outcome end
 
-        local vars = SandboxVars.JMXP
+        local vars = SandboxVars.JMMWTL
         if vars and vars.StrengthForceDoorXP > 0 then
             addXp(self.character, Perks.Strength, vars.StrengthForceDoorXP)
         end

@@ -33,21 +33,21 @@ end
 local handlers = {
     -- Covers both running and sprinting.
     Run = function(p, v)
-        local amount = boosted(p, v, v.SprintRunXP, v.SprintZombieMult)
+        local amount = boosted(p, v, v.SprintingRunXP, v.SprintingRunZombieMult)
         award(p, Perks.Sprinting, amount)
-        if v.SprintGiveFitness then award(p, Perks.Fitness, amount) end
+        if v.SprintingRunGiveFitness then award(p, Perks.Fitness, amount) end
     end,
-    Nimble = function(p, v)
-        award(p, Perks.Nimble, boosted(p, v, v.NimbleXP, v.NimbleZombieMult))
+    CombatStance = function(p, v)
+        award(p, Perks.Nimble, boosted(p, v, v.NimbleCombatStanceXP, v.NimbleCombatStanceZombieMult))
     end,
     Window = function(p, v)
         award(p, Perks.Fitness, boosted(p, v, v.FitnessWindowXP, v.FitnessWindowZombieMult))
     end,
     TallFence = function(p, v)
-        award(p, Perks.Strength, boosted(p, v, v.StrengthWallXP, v.StrengthZombieMult))
+        award(p, Perks.Strength, boosted(p, v, v.StrengthTallFenceXP, v.StrengthTallFenceZombieMult))
     end,
     ShortFence = function(p, v)
-        award(p, Perks.Fitness, boosted(p, v, v.FitnessFenceXP, v.FitnessZombieMult))
+        award(p, Perks.Fitness, boosted(p, v, v.FitnessShortFenceXP, v.FitnessShortFenceZombieMult))
     end,
     Drag = function(p, v)
         award(p, Perks.Strength, boosted(p, v, v.StrengthDragXP, v.StrengthDragZombieMult))
@@ -55,9 +55,9 @@ local handlers = {
 }
 
 local function onClientCommand(module, command, player, args)
-    if module ~= "JMXP" or not player or player:isDead() then return end
+    if module ~= "JMMWTL" or not player or player:isDead() then return end
     local handler = handlers[command]
-    if handler and SandboxVars.JMXP then handler(player, SandboxVars.JMXP) end
+    if handler and SandboxVars.JMMWTL then handler(player, SandboxVars.JMMWTL) end
 end
 
 Events.OnClientCommand.Add(onClientCommand)

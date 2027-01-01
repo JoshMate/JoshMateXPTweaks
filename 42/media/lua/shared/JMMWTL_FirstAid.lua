@@ -51,7 +51,7 @@ local function install()
 
         -- A sterile dressing appeared AND a non-sterile one was used up (so unpacking a box does not count).
         local made = math.min(after.sterile - before.sterile, before.plain - after.plain)
-        local vars = SandboxVars.JMXP
+        local vars = SandboxVars.JMMWTL
         if made > 0 and vars and vars.FirstAidSterilizeXP > 0 then
             addXp(self.character, Perks.Doctor, made * vars.FirstAidSterilizeXP)
         end

@@ -1,7 +1,7 @@
 -- Detects movement and climbing for local players, then asks the server to award XP.
 -- In single player the "server" is the same game, so one code path covers both.
 
-local MODULE = "JMXP"
+local MODULE = "JMMWTL"
 local MAX_STEP = 1.5 -- bigger jumps in one update are teleports, not movement
 local tracked = {}
 
@@ -9,7 +9,7 @@ local function getState(player)
     local index = player:getPlayerNum()
     local state = tracked[index]
     if not state or state.player ~= player then
-        state = { player = player, run = 0, nimble = 0, drag = 0 }
+        state = { player = player, run = 0, combatStance = 0, drag = 0 }
         tracked[index] = state
     end
     return state
@@ -74,7 +74,7 @@ end
 local function onPlayerUpdate(player)
     if not player or not player:isLocalPlayer() or player:isDead() then return end
 
-    local vars = SandboxVars.JMXP
+    local vars = SandboxVars.JMMWTL
     if not vars then return end
 
     local state = getState(player)
@@ -96,9 +96,9 @@ local function onPlayerUpdate(player)
     if isDraggingBody(player) then
         addDistance(player, state, "drag", distance, vars.StrengthDragTiles, "Drag")
     elseif player:isRunning() or player:isSprinting() then
-        addDistance(player, state, "run", distance, vars.SprintTiles, "Run")
+        addDistance(player, state, "run", distance, vars.SprintingRunTiles, "Run")
     elseif player:isAiming() then
-        addDistance(player, state, "nimble", distance, vars.NimbleTiles, "Nimble")
+        addDistance(player, state, "combatStance", distance, vars.NimbleCombatStanceTiles, "CombatStance")
     end
 end
 

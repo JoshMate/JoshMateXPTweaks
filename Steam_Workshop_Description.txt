@@ -1,4 +1,4 @@
-[h1]Josh Mate's XP Tweaks[/h1]
+[h1]More Ways To Level[/h1]
 New, configurable ways to earn XP for existing skills. Built for Build 42.23 with multiplayer support.
 
 They are designed add more consistent XP gains to tasks that either award no XP or do it randomly which leads to inconsistent levelling.
@@ -11,8 +11,8 @@ The default values are set to be quite low as to not affect vanilla balance, you
 [*][b]Nimble:[/b] move in combat stance
 [*][b]Strength:[/b] climb tall fences, drag corpses and force doors open with a crowbar
 [*][b]Fitness:[/b] hop short fences and climb through windows
-[*][b]First Aid:[/b] sterilize bandages and rags
-[*][b]Tailoring:[/b] pick thread
+[*][b]First Aid:[/b] sterilize bandages and rags, wash yourself, your gear and your items
+[*][b]Tailoring:[/b] pick thread, rip clothing and sheets, and cut up denim, leather and belts
 [*][b]Welding:[/b] refill blow torches with propane
 [*][b]Mechanics:[/b] inflate tires that are below max pressure
 [*][b]Electrical:[/b] add light bulbs to lights that have none
@@ -41,8 +41,8 @@ Running, sprinting, combat movement, corpse dragging and climbing fences or wind
 [list]
 [*]XP per tall fence climbed (3)
 [*]Zombie XP multiplier for climbing (x2)
-[*]XP when dragging a corpse (2)
-[*]Tiles required to gain XP for dragging (3)
+[*]XP when dragging a corpse (1)
+[*]Tiles required to gain XP for dragging (2)
 [*]Zombie XP multiplier for dragging (x2)
 [*]XP per door forced open (4)
 [/list]
@@ -56,10 +56,12 @@ Running, sprinting, combat movement, corpse dragging and climbing fences or wind
 [b]First Aid[/b]
 [list]
 [*]XP per item sterilized (1)
+[*]XP per wash of yourself, a piece of gear or an item (0.2)
 [/list]
 [b]Tailoring[/b]
 [list]
 [*]XP per thread picked (0.25)
+[*]XP per item ripped or cut up (0.2)
 [/list]
 [b]Welding[/b]
 [list]

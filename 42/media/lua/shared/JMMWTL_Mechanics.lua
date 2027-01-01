@@ -12,7 +12,7 @@ local function install()
     -- Queued actions are created before earlier ones finish, so read the pressure again on start.
     local originalStart = ISInflateTire.start
     ISInflateTire.start = function(self, ...)
-        self.jmxpStartPsi = self.part:getContainerContentAmount()
+        self.jmmwtlStartPsi = self.part:getContainerContentAmount()
         return originalStart(self, ...)
     end
 
@@ -24,9 +24,9 @@ local function install()
         if isClient() or not completed or not self.part:getInventoryItem() then return completed end
 
         -- A dedicated server never runs start(), but creates the action when it begins.
-        local startPsi = self.jmxpStartPsi or self.psiStart
+        local startPsi = self.jmmwtlStartPsi or self.psiStart
         local wasLow = startPsi < self.part:getContainerCapacity() - PSI_TOLERANCE
-        local vars = SandboxVars.JMXP
+        local vars = SandboxVars.JMMWTL
         if wasLow and vars and vars.MechanicsInflateXP > 0 then
             addXp(self.character, Perks.Mechanics, vars.MechanicsInflateXP)
         end

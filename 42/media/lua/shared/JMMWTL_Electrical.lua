@@ -13,7 +13,7 @@ local function install()
         -- Multiplayer clients never award XP; the server runs this itself.
         if isClient() or not wasEmpty or not self.lightswitch:hasLightBulb() then return result end
 
-        local vars = SandboxVars.JMXP
+        local vars = SandboxVars.JMMWTL
         if vars and vars.ElectricalBulbXP > 0 then
             addXp(self.character, Perks.Electricity, vars.ElectricalBulbXP)
         end

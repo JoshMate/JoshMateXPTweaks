@@ -1,229 +1,249 @@
 VERSION = 1,
 
-option JMXP.GlobalZombieRange
+option JMMWTL.GlobalZombieRange
 {
     type = integer,
     min = 0,
     max = 100,
     default = 5,
-    page = JMXP,
-    translation = JMXP_GlobalZombieRange,
+    page = JMMWTL,
+    translation = JMMWTL_GlobalZombieRange,
 }
 
-option JMXP.SprintRunXP
+option JMMWTL.SprintingRunXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 1,
-    page = JMXP,
-    translation = JMXP_SprintRunXP,
+    page = JMMWTL,
+    translation = JMMWTL_SprintingRunXP,
 }
 
-option JMXP.SprintTiles
+option JMMWTL.SprintingRunTiles
 {
     type = integer,
     min = 1,
     max = 10000,
     default = 30,
-    page = JMXP,
-    translation = JMXP_SprintTiles,
+    page = JMMWTL,
+    translation = JMMWTL_SprintingRunTiles,
 }
 
-option JMXP.SprintZombieMult
+option JMMWTL.SprintingRunZombieMult
 {
     type = double,
     min = 0,
     max = 100,
     default = 2,
-    page = JMXP,
-    translation = JMXP_SprintZombieMult,
+    page = JMMWTL,
+    translation = JMMWTL_SprintingRunZombieMult,
 }
 
-option JMXP.SprintGiveFitness
+option JMMWTL.SprintingRunGiveFitness
 {
     type = boolean,
     default = true,
-    page = JMXP,
-    translation = JMXP_SprintGiveFitness,
+    page = JMMWTL,
+    translation = JMMWTL_SprintingRunGiveFitness,
 }
 
-option JMXP.NimbleXP
+option JMMWTL.NimbleCombatStanceXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 1,
-    page = JMXP,
-    translation = JMXP_NimbleXP,
+    page = JMMWTL,
+    translation = JMMWTL_NimbleCombatStanceXP,
 }
 
-option JMXP.NimbleTiles
+option JMMWTL.NimbleCombatStanceTiles
 {
     type = integer,
     min = 1,
     max = 10000,
     default = 10,
-    page = JMXP,
-    translation = JMXP_NimbleTiles,
+    page = JMMWTL,
+    translation = JMMWTL_NimbleCombatStanceTiles,
 }
 
-option JMXP.NimbleZombieMult
+option JMMWTL.NimbleCombatStanceZombieMult
 {
     type = double,
     min = 0,
     max = 100,
     default = 2,
-    page = JMXP,
-    translation = JMXP_NimbleZombieMult,
+    page = JMMWTL,
+    translation = JMMWTL_NimbleCombatStanceZombieMult,
 }
 
-option JMXP.StrengthWallXP
+option JMMWTL.StrengthTallFenceXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 3,
-    page = JMXP,
-    translation = JMXP_StrengthWallXP,
+    page = JMMWTL,
+    translation = JMMWTL_StrengthTallFenceXP,
 }
 
-option JMXP.StrengthZombieMult
+option JMMWTL.StrengthTallFenceZombieMult
 {
     type = double,
     min = 0,
     max = 100,
     default = 2,
-    page = JMXP,
-    translation = JMXP_StrengthZombieMult,
+    page = JMMWTL,
+    translation = JMMWTL_StrengthTallFenceZombieMult,
 }
 
-option JMXP.StrengthDragXP
+option JMMWTL.StrengthDragXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 1,
-    page = JMXP,
-    translation = JMXP_StrengthDragXP,
+    page = JMMWTL,
+    translation = JMMWTL_StrengthDragXP,
 }
 
-option JMXP.StrengthDragTiles
+option JMMWTL.StrengthDragTiles
 {
     type = integer,
     min = 1,
     max = 10000,
     default = 2,
-    page = JMXP,
-    translation = JMXP_StrengthDragTiles,
+    page = JMMWTL,
+    translation = JMMWTL_StrengthDragTiles,
 }
 
-option JMXP.StrengthDragZombieMult
+option JMMWTL.StrengthDragZombieMult
 {
     type = double,
     min = 0,
     max = 100,
     default = 2,
-    page = JMXP,
-    translation = JMXP_StrengthDragZombieMult,
+    page = JMMWTL,
+    translation = JMMWTL_StrengthDragZombieMult,
 }
 
-option JMXP.StrengthForceDoorXP
+option JMMWTL.StrengthForceDoorXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 4,
-    page = JMXP,
-    translation = JMXP_StrengthForceDoorXP,
+    page = JMMWTL,
+    translation = JMMWTL_StrengthForceDoorXP,
 }
 
-option JMXP.FitnessFenceXP
+option JMMWTL.FitnessShortFenceXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 1,
-    page = JMXP,
-    translation = JMXP_FitnessFenceXP,
+    page = JMMWTL,
+    translation = JMMWTL_FitnessShortFenceXP,
 }
 
-option JMXP.FitnessZombieMult
+option JMMWTL.FitnessShortFenceZombieMult
 {
     type = double,
     min = 0,
     max = 100,
     default = 2,
-    page = JMXP,
-    translation = JMXP_FitnessZombieMult,
+    page = JMMWTL,
+    translation = JMMWTL_FitnessShortFenceZombieMult,
 }
 
-option JMXP.FitnessWindowXP
+option JMMWTL.FitnessWindowXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 1,
-    page = JMXP,
-    translation = JMXP_FitnessWindowXP,
+    page = JMMWTL,
+    translation = JMMWTL_FitnessWindowXP,
 }
 
-option JMXP.FitnessWindowZombieMult
+option JMMWTL.FitnessWindowZombieMult
 {
     type = double,
     min = 0,
     max = 100,
     default = 2,
-    page = JMXP,
-    translation = JMXP_FitnessWindowZombieMult,
+    page = JMMWTL,
+    translation = JMMWTL_FitnessWindowZombieMult,
 }
 
-option JMXP.FirstAidSterilizeXP
+option JMMWTL.FirstAidSterilizeXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 1,
-    page = JMXP,
-    translation = JMXP_FirstAidSterilizeXP,
+    page = JMMWTL,
+    translation = JMMWTL_FirstAidSterilizeXP,
 }
 
-option JMXP.TailoringThreadXP
+option JMMWTL.FirstAidWashXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 0.2,
+    page = JMMWTL,
+    translation = JMMWTL_FirstAidWashXP,
+}
+
+option JMMWTL.TailoringThreadXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 0.25,
-    page = JMXP,
-    translation = JMXP_TailoringThreadXP,
+    page = JMMWTL,
+    translation = JMMWTL_TailoringThreadXP,
 }
 
-option JMXP.WeldingRefillXP
+option JMMWTL.TailoringRipXP
+{
+    type = double,
+    min = 0,
+    max = 1000,
+    default = 0.2,
+    page = JMMWTL,
+    translation = JMMWTL_TailoringRipXP,
+}
+
+option JMMWTL.WeldingRefillXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 1,
-    page = JMXP,
-    translation = JMXP_WeldingRefillXP,
+    page = JMMWTL,
+    translation = JMMWTL_WeldingRefillXP,
 }
 
-option JMXP.MechanicsInflateXP
+option JMMWTL.MechanicsInflateXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 1,
-    page = JMXP,
-    translation = JMXP_MechanicsInflateXP,
+    page = JMMWTL,
+    translation = JMMWTL_MechanicsInflateXP,
 }
 
-option JMXP.ElectricalBulbXP
+option JMMWTL.ElectricalBulbXP
 {
     type = double,
     min = 0,
     max = 1000,
     default = 0.5,
-    page = JMXP,
-    translation = JMXP_ElectricalBulbXP,
+    page = JMMWTL,
+    translation = JMMWTL_ElectricalBulbXP,
 }
